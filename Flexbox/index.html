@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Document</title>
+    </head>
+    <style>
+        header {
+            background-color: rgb(127, 88, 164);
+            color: rgb(255, 251, 246);
+            text-align: center;
+            padding: 10px;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        main {
+            margin: 10px;
+        }
+        .flex-container * {
+            width: 150px;
+            height: 150px;
+            text-align: center;
+            border: 3px solid black;
+            line-height: 150px;
+        }
+        .flex-container {
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        footer {
+            background-color: rgb(242, 128, 206);
+            color: rgb(252, 246, 240);
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Flexbox Website</h1>
+            </header>
+            <main>
+                <p>Flexbox is a CSS layout module that makes it easier to create flexible and responsive layouts.</p>
+                <div class="flex-container">
+                    <!-- This is the flex container that contains four flex items -->
+                    <div style="background-color: rgb(210, 59, 59); color: aliceblue; order: 3">Item 1</div>
+                    <div style="background-color: rgb(104, 78, 233); color: aliceblue; order: 2">Item 2</div>
+                    <div style="background-color: rgb(35, 189, 63); color: aliceblue; order: 1">Item 3</div>
+                    <div style="background-color: rgb(210, 59, 155); color: aliceblue">Item 4</div>
+                </div>
+            </main>
+            <footer>&copy; 2023 CN</footer>
+        </div>
+    </body>
+</html>

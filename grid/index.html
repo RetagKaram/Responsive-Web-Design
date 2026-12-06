@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            header,
+            footer {
+                background-color: rgb(208, 179, 235);
+                color: #fdf3e7;
+                text-align: center;
+                padding: 10px;
+            }
+
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            nav {
+                display: flex;
+                justify-content: center;
+                background-color: blanchedalmond;
+                height: 50px;
+            }
+            nav a {
+                color: rgb(129, 90, 146);
+                text-decoration: none;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-grow: 1;
+            }
+            nav a:hover {
+                background-color: rgb(107, 77, 110);
+                color: beige;
+            }
+            @media (max-width: 300px) {
+                nav {
+                    flex-direction: column;
+                    height: 100px;
+                }
+            }
+
+            main {
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                gap: 20px;
+                padding: 20px;
+            }
+            aside {
+                background-color: #fdf3e7;
+                padding: 10px;
+            }
+
+            .chess-container {
+                display: grid;
+                grid-template-columns: repeat(8, 1fr);
+                border: 2px, solid black;
+            }
+            .black {
+                background-color: black;
+                height: 8vw;
+            }
+
+            @media (max-width: 600px) {
+                main {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <h1 class="title">My Website</h1>
+            <nav class="links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section class="content">
+                <article>
+                    <h2 class="welcome">Welcome to our website!</h2>
+                    <p class="intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </article>
+
+                <article>
+                    <h2 class="about">About Us</h2>
+                    <p class="website">We are a software engineering teaching Academy.</p>
+                </article>
+                <div class="chess-container">
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                </div>
+            </section>
+            <aside>
+                <h2 class="Latest">Latest News</h2>
+                <ul>
+                    <li><a href="#">New Course Released</a></li>
+                    <li><a href="#">Upcoming Events</a></li>
+                </ul>
+            </aside>
+        </main>
+        <footer>
+            <p>&copy; 2023 My Website</p>
+        </footer>
+    </body>
+</html>

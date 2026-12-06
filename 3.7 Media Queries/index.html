@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .world {
+                display: none;
+            }
+            .salah {
+                position: absolute;
+                height: 150px;
+            }
+            .salah-postion {
+                position: absolute;
+                top: 140px;
+                left: 50px;
+            }
+            .ellempy-postion {
+                position: absolute;
+                top: 140px;
+                right: 75px;
+            }
+            .el-lemby {
+                position: absolute;
+                height: 135px;
+                right: 0;
+            }
+
+            @media (max-width: 600px) {
+                .world {
+                    display: block;
+                }
+                .salah,
+                .el-lemby,
+                .salah-postion,
+                .ellempy-postion {
+                    display: none;
+                }
+            }
+
+            @media (max-width: 400px) {
+                .world {
+                    display: none;
+                }
+                body {
+                    background-color: rgb(210, 194, 225);
+                    background-image: url(https://i.pinimg.com/originals/14/3a/8b/143a8b72fa1c906f5e2a4b83bebc60b4.jpg);
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <img class="world image" src="./World is so small.png" alt="" />
+        <img class="salah" src="./Salah.png" alt="" />
+        <img class="el-lemby" src="./El lemby.png" alt="" />
+        <h1 class="salah-postion">أستاذ لمبي</h1>
+        <h1 class="ellempy-postion">صلاح إبن الناظر؟</h1>
+        <h1 class="world text">الدنيا ضيقة أوي يا جدعان</h1>
+    </body>
+</html>

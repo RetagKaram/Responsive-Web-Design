@@ -1,0 +1,43 @@
+body {
+    background-color: #f8eee9;
+    font-family: Georgia, serif;
+}
+
+.navbar {
+    background-color: #ead2c8 !important;
+}
+
+.navbar-brand {
+    color: #7a4f45 !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #7a4f45 !important;
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #fffaf7;
+}
+
+.card-title {
+    color: #7a4f45;
+}
+
+.card-text {
+    color: #8b6b61;
+}
+
+.btn {
+    background-color: #c98f9d;
+    color: white;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #ad7483;
+    color: white;
+}

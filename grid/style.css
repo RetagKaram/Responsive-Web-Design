@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(255, 252, 222);
+    text-align: center;
+}
+
+.title {
+    border: solid, purple;
+    background-color: rgb(236, 213, 241);
+    border-radius: 10px;
+}
+
+.links a:hover {
+    color: rgb(128, 103, 139);
+}
+
+.Latest,
+.title,
+.welcome,
+.about {
+    color: rgb(119, 75, 158);
+    font-family: "Playpen Sans", cursive;
+}
+
+.intro,
+.website {
+    color: rgb(165, 140, 185);
+}

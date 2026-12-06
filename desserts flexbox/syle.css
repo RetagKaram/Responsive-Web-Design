@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.marble {
+    width: 300px;
+    height: 300px;
+    border: solid black 2px;
+}
+
+.red {
+    width: 300px;
+    height: 300px;
+    border: solid black 2px;
+}
+
+.pis {
+    width: 300px;
+    height: 300px;
+    border: solid black 2px;
+}
+
+.lot {
+    width: 300px;
+    height: 300px;
+    border: solid black 2px;
+}
+
+.cho {
+    width: 300px;
+    height: 300px;
+    border: solid black 2px;
+}
+
+.tir {
+    width: 300px;
+    height: 300px;
+    border: solid black 2px;
+}
+
+#start {
+    background-color: rgb(122, 95, 61);
+    color: rgb(255, 248, 236);
+    text-align: center;
+    padding: 30px;
+}
+
+#end {
+    background-color: rgb(122, 95, 61);
+    color: rgb(255, 248, 236);
+    text-align: center;
+    padding: 15px;
+}
+
+#sen {
+    background-color: rgb(241, 227, 205);
+    color: rgb(119, 84, 55);
+    text-align: center;
+    padding: 5px;
+}
+
+.flex-cake * {
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    border: 3px solid black;
+    line-height: 150px;
+}
+
+.flex-cake {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}

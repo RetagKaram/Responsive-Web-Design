@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Best Friends</title>
+        <style>
+            #Bestfriends,
+            .Bestfriends {
+                display: none;
+            }
+
+            #bluehand {
+                position: absolute;
+                height: 150px;
+                left: 0;
+            }
+
+            #pinkhand {
+                position: absolute;
+                height: 150px;
+                right: 0;
+            }
+
+            .Best {
+                position: absolute;
+                top: 150px;
+                left: 50px;
+            }
+
+            .Friends {
+                position: absolute;
+                top: 150px;
+                right: 75px;
+            }
+
+            @media (max-width: 600px) {
+                #bluehand,
+                #pinkhand,
+                .Best,
+                .Friends {
+                    display: none;
+                }
+
+                #Bestfriends {
+                    display: block;
+                    height: 200px;
+                    margin: auto;
+                }
+
+                .Bestfriends {
+                    display: block;
+                    text-align: center;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <img id="bluehand" src="https://i.pinimg.com/736x/74/6d/19/746d19d9558993ab11b7aa027e76144d.jpg" alt="" />
+
+        <img id="pinkhand" src="https://i.pinimg.com/736x/f9/c4/ad/f9c4ad142667be75a09dc6536291e753.jpg" alt="" />
+
+        <img id="Bestfriends" src="https://i.pinimg.com/736x/a2/ed/9d/a2ed9d71c8a3ce89ddd2a0366473daec.jpg" alt="" />
+
+        <p class="Best">Best</p>
+        <p class="Friends">Friends</p>
+        <p class="Bestfriends">Best Friends Forever</p>
+    </body>
+</html>
